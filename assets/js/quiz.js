@@ -176,6 +176,8 @@ opcoes.forEach(function(item, i){
 //função para passar pergunta
 function prosseguir(){
     if (indicador == 9){
+        indicador++
+        
         jogo.style.display = "none"
         resultado.style.display = "flex"
 
