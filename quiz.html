@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="assets/images/icon.webp">
+    <link rel="stylesheet" href="assets/css/quiz.css">
+    <title>quiz</title>
+</head>
+<body>
+    <!--Tela do jogo-->
+    <div id="jogo">
+        <div id="quadro">
+            <h1 id="ordem"></h1>
+
+            <p id="pergunta"><p>
+
+            <div id="opções">
+                <button type="button" class="opção"> </button>
+                <button type="button" class="opção"> </button>
+                <button type="button" class="opção"> </button>
+                <button type="button" class="opção"> </button>
+            </div>
+
+            <span id="correção"></span>
+
+            <button type="button" id="botao-prosseguir" onclick="prosseguir()">Prosseguir >></button>
+
+            <div id="progresso"></div>
+
+            <img src="assets/images/cain-idle.png" id="cain">
+        </div>
+    </div>
+
+    <!--Tela de resultado do quiz-->
+    <div id="resultado">
+        <div>
+            <h1 id="pontuação-final"></h1>
+            <h2 id="avaliação"></h2>
+            <img src="assets/images/cain-gif.gif" id="cain-resultado">
+        </div>
+
+        <a href="index.html" id="botao-menu">Retornar ao Menu</a>
+    </div>
+    <script src="assets/js/quiz.js"></script>
+</body>
+</html>
